@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Church Timings - CLJC</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #faf8f4,
+        #ffffff,
+        #f3f7fb
+    );
+
+    padding:50px 20px;
+}
+
+/* Heading */
+
+.page-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    color:#1d3557;
+
+    font-size:clamp(2rem,4vw,3rem);
+}
+
+.page-title::after{
+
+    content:"";
+
+    display:block;
+
+    width:120px;
+    height:4px;
+
+    margin:15px auto;
+
+    background:#d4af37;
+
+    border-radius:10px;
+}
+
+/* Container */
+
+.cards-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+}
+
+/* Flip Card */
+
+.flip-card{
+
+    width:350px;
+
+    height:450px;
+
+    perspective:1200px;
+}
+
+.flip-inner{
+
+    width:100%;
+    height:100%;
+
+    position:relative;
+
+    transform-style:preserve-3d;
+
+    transition:transform .8s ease;
+}
+.flip-card.flip-mobile .flip-inner{
+    transform:rotateY(180deg);
+}
+
+.front,
+.back{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+    backface-visibility:hidden;
+    border-radius:30px;
+    overflow:hidden;
+    border:3px solid #d4af37;
+    background:rgba(255,255,255,.55);
+    backdrop-filter:blur(15px);
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08),
+    0 0 20px rgba(212,175,55,.15);
+    padding:30px;
+}
+
+/* Front */
+
+.front{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+}
+
+.front h2{
+
+    color:#1d3557;
+
+    margin-top:20px;
+
+    font-size:2rem;
+}
+
+.front p{
+
+    margin-top:15px;
+
+    color:#555;
+}
+
+.church-icon{
+
+    font-size:5rem;
+}
+
+/* Back */
+
+.back{
+
+    transform:rotateY(180deg);
+    transform:rotateY(180deg);
+    color:#1d3557;
+    overflow-y:auto;
+    color:#1d3557;
+}
+
+.back h3{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#d4af37;
+}
+
+.back ul{
+
+    list-style:none;
+}
+
+.back li{
+
+    margin-bottom:15px;
+
+    padding:10px;
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+
+    line-height:1.5;
+}
+.back-container{
+
+    text-align:center;
+
+    margin:50px 0;
+}
+
+.back-home{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:#1d3557;
+
+    font-weight:600;
+
+    padding:12px 25px;
+
+    border:2px solid #d4af37;
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.7);
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s ease;
+}
+
+.back-home:hover{
+
+    background:#d4af37;
+
+    color:white;
+
+    transform:translateY(-2px);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .flip-card{
+
+        width:100%;
+
+        max-width:350px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="page-title">
+Church Timings
+</h1>
+
+<div class="cards-container">
+
+    <!-- Kajuluru -->
+
+    <div class="flip-card">
+
+        <div class="flip-inner">
+
+            <div class="front">
+
+                <div class="church-icon">⛪</div>
+
+                <h2>Kajuluru</h2>
+
+                <p>Click to View Timings</p>
+
+            </div>
+
+            <div class="back">
+
+                <h3>Kajuluru Timings</h3>
+
+                <ul>
+
+                    <li>
+                        <b>Worship</b><br>
+                        Sunday 7:00 AM
+                    </li>
+
+                    <li>
+                        <b>Sunday School</b><br>
+                        Sunday 10:00 AM
+                    </li>
+
+                    <li>
+                        <b>Fasting Prayer</b><br>
+                        Friday 9:00 AM
+                    </li>
+
+                    <li>
+                        <b>Youth Meeting &
+                        Deacon's Prayer</b><br>
+                        Saturday 7:00 PM
+                    </li>
+
+                    <li>
+                        <b>Whole Night Prayer</b><br>
+                        Every Month Last Wednesday 8:00 PM - 2:00 AM
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Gollapalem -->
+
+    <div class="flip-card">
+
+        <div class="flip-inner">
+
+            <div class="front">
+
+                <div class="church-icon">⛪</div>
+
+                <h2>Gollapalem</h2>
+
+                <p>Click to View Timings</p>
+
+            </div>
+
+            <div class="back">
+
+                <h3>Gollapalem Timings</h3>
+
+                <ul>
+
+                    <li>
+                        <b>Sunday School</b><br>
+                        Sunday 8:00 AM
+                    </li>
+
+                    <li>
+                        <b>Worship</b><br>
+                        Sunday 9:00 AM
+                    </li>
+
+                    <li>
+                        <b>Bible Study</b><br>
+                        Wednesday 8:00 AM
+                    </li>
+
+                    <li>
+                        <b>Fasting Prayer</b><br>
+                        Friday 10:00 AM
+                    </li>
+
+                    <li>
+                        <b>Youth Meeting &
+                        Deacon's Prayer</b><br>
+                        Saturday 7:00 PM
+                    </li>
+
+                    <li>
+                        <b>Lord Supper</b><br>
+                        Every Month First Sunday 2:00 PM
+                    </li>
+
+                    <li>
+                        <b>Whole Night Prayer</b><br>
+                        Every Month Last Wednesday 8:00 PM - 2:00 AM
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+document.querySelectorAll('.flip-card').forEach((card)=>{
+
+    card.addEventListener('click',()=>{
+
+        card.classList.toggle('flip-mobile');
+
+    });
+
+});
+</script>
+</body>
+<div class="back-container">
+
+    <a href="index.html" class="back-home">
+        ← Back to Home
+    </a>
+
+</div>
+</html>
