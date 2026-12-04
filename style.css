@@ -43,21 +43,39 @@ body{   font-family:Arial, sans-serif;
                     color:#555;
                     margin-top:3px;}
 .church-prefix{
-    font-size:0.9rem;
-    font-weight:600;
+
+    font-size:clamp(0.9rem,1.5vw,1.1rem);
+
+    font-weight:700;
+
     letter-spacing:3px;
+
     text-transform:uppercase;
+
     color:#d4af37;
+
+    display:block;
+
     margin-bottom:4px;
 }
 .church-name{
-    font-size:clamp(1.4rem,2.5vw,2.2rem);
-    font-weight:700;
+
+    font-size:clamp(1.8rem,4vw,2.8rem);
+
+    font-weight:800;
+
     color:#4FA8FF;
+
     letter-spacing:1px;
+
     line-height:1.1;
+
     margin:0;
-    transition:all .35s ease;
+
+    text-shadow:
+        0 1px 1px rgba(255,255,255,.5);
+
+    transition:.35s ease;
 }
 .right-section{ display:flex;
                 align-items:center;
@@ -437,7 +455,7 @@ body{   font-family:Arial, sans-serif;
     transition:.3s ease;
 }
 
-.back-home:hover{
+.back-home:active{
 
     background:#d4af37;
 
