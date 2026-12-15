@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ministries & Activities | CLJC</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial,sans-serif;
+
+    min-height:100vh;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(79,168,255,0.12),
+    transparent 35%),
+
+    radial-gradient(circle at bottom right,
+    rgba(212,175,55,0.08),
+    transparent 40%),
+
+    linear-gradient(
+        135deg,
+        #faf8f4,
+        #ffffff,
+        #f5f9ff
+    );
+
+    overflow-x:hidden;
+}
+
+/* TITLE */
+
+.page-title{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    color:#1d3557;
+
+    font-size:clamp(2rem,4vw,3rem);
+
+    animation:fadeUp 1s ease;
+}
+
+.page-title::after{
+
+    content:"";
+
+    display:block;
+
+    width:100px;
+
+    height:4px;
+
+    margin:15px auto;
+
+    background:#d4af37;
+
+    border-radius:20px;
+}
+
+/* CONTAINER */
+
+.ministries-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px 20px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+/* CARD */
+
+.ministry-card{
+
+    text-decoration:none;
+
+    text-align:center;
+
+    color:#1d3557;
+
+    padding:30px 20px;
+
+    border:3px solid #d4af37;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.70);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s ease;
+
+    animation:fadeUp 1s ease;
+}
+
+.ministry-card:hover{
+
+    transform:translateY(-5px);
+}
+
+/* GOLD ONLY WHEN CLICKED */
+
+.ministry-card:active{
+
+    background:#d4af37;
+
+    color:white;
+
+    transform:scale(.98);
+}
+
+.ministry-card h3{
+
+    margin-top:15px;
+
+    margin-bottom:10px;
+
+    font-size:1.4rem;
+}
+
+.ministry-card p{
+
+    color:#555;
+
+    line-height:1.6;
+}
+
+.icon{
+
+    width:80px;
+
+    height:80px;
+
+    object-fit:contain;
+}
+
+/* BACK BUTTON */
+
+.back-container{
+
+    text-align:center;
+
+    margin:50px 0;
+}
+
+.back-home{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    color:#1d3557;
+
+    padding:12px 25px;
+
+    border:2px solid #d4af37;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    background:rgba(255,255,255,.7);
+
+    transition:.3s ease;
+}
+
+.back-home:active{
+
+    background:#d4af37;
+
+    color:white;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .ministries-container{
+
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 class="page-title">
+Ministries & Activities
+</h1>
+
+<div class="ministries-container">
+
+    <a href="worship" class="ministry-card">
+
+        <img src="worship.png"
+             alt="worship"
+             class="icon">
+
+        <h3>Sonday Worships</h3>
+
+        <p>
+            Worship services and fellowship meetings.
+        </p>
+
+    </a>
+
+    <a href="church-meetings.html" class="ministry-card">
+
+        <img src="church-meetings.png"
+             alt="Church Events"
+             class="icon">
+
+        <h3>Church Meetings</h3>
+
+        <p>
+            Special church programs and gatherings.
+        </p>
+
+    </a>
+
+    <a href="gospel-meetings.html" class="ministry-card">
+
+        <img src="gospel-meetings.png"
+             alt="Gospel Meetings"
+             class="icon">
+
+        <h3>Thanks Giving Gospel Meetings</h3>
+
+        <p>
+            Outreach programs and evangelism meetings.
+        </p>
+
+    </a>
+
+    <a href="cottage.html" class="ministry-card">
+
+        <img src="cottage.png"
+             alt="Songs"
+             class="icon">
+
+        <h3>Cottage Meetings</h3>
+
+        <p>
+            Song books and worship resources.
+        </p>
+
+    </a>
+
+    <a href="sunday-school.html" class="ministry-card">
+
+        <img src="sunday-school.png"
+             alt="Sunday School"
+             class="icon">
+
+        <h3>Sunday School</h3>
+
+        <p>
+            Children's programs and activities.
+        </p>
+
+    </a>
+
+    <a href="baptisms.html" class="ministry-card">
+
+        <img src="baptism.png"
+             alt="Baptisms"
+             class="icon">
+
+        <h3>Baptismal Services</h3>
+
+        <p>
+            Baptism services and testimonies.
+        </p>
+
+    </a>
+
+</div>
+
+<div class="back-container">
+
+    <a href="index.html"
+       class="back-home">
+
+       ← Back to Home
+
+    </a>
+
+</div>
+
+</body>
+
+</html>
